@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bryan-FX – Minecraft Plugin Dev &amp; FRC Programmer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav><span class="logo">Your Name</span><div class="links"><a href="#work">Plugins</a><a href="#frc">FRC</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<div>
+<h1>I build Minecraft plugins and robots.</h1>
+<p class="lead">Java developer making server plugins, small tools, and code for an FRC robotics team.</p>
+<div class="btns"><a class="btn main" href="#work">See my plugins</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<div class="con" aria-label="Interactive console">
+<div class="bar"><i></i><i></i><i></i><span>server console</span></div>
+<div id="log" role="log" aria-live="polite"></div>
+<form class="in" id="f" onsubmit="return false"><b>/</b><input id="cmd" autocomplete="off" spellcheck="false" aria-label="Type a command" placeholder="type a command, or tap one below"></form>
+<div class="chips"><button data-c="help">help</button><button data-c="plugins">plugins</button><button data-c="frc">frc</button><button data-c="contact">contact</button></div>
+</div>
+</header>
+
+<section id="work">
+<h2>Plugins and projects</h2>
+<div class="proj"><h3>Officer Steve</h3><p>A Paper plugin that adds a officer that attacks people who kills other players.</p><div class="tags"><span>Java</span><span>Paper API</span><span>YAML configs</span></div><a class="go" href="#">View on GitHub</a></div>
+<div class="proj"><h3>Ban Hammer</h3><p>A light-weight Announcer that makes it known who gets banned in the server.</p><div class="tags"><span>Java</span><span>Vault</span><span>MySQL</span></div><a class="go" href="#">View on SpigotMC</a></div>
+<div class="proj tool"><h3>Echo</h3><p>A Medium-weight Logger that keeps record of what everyone does and takes .</p><div class="tags"><span>Python</span><span>CLI</span></div><a class="go" href="#">View on GitHub</a></div>
+</section>
+
+<section id="frc">
+<h2>FRC Robotics</h2>
+<div class="frcbox">
+<div class="team">9207<small>RedNeck Robotics</small></div>
+<div>
+<p class="sub" style="margin-bottom:0">I program robots for FIRST Robotics Competition, where six weeks of build season turn into a 120-pound machine that plays a game.</p>
+<ul>
+<li>Write robot code in Java with WPILib and command-based design.</li>
+<li>Work on autonomous routines, drivetrain control and vision.</li>
+<li>Help teammates test, debug and deploy code at competitions.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2>What I use</h2>
+<p class="sub">Tools I reach for most.</p>
+<div class="skills">
+<div><h3>Minecraft</h3><p>Java and Paper, event listeners and commands.</p></div>
+<div><h3>Robotics</h3><p>WPILib, command-based code, PID tuning, PathPlanner, Limelight vision.</p></div>
+<div><h3>General</h3><p>Git and GitHub, Gradle, Maven, Python, SQL, debugging under pressure.</p></div>
+</div>
+</section>
+
+<footer id="contact">
+<a class="big" href="mailto:Schoolcraft@bryanfx.codes">Schoolcraft@bryanfx.codes</a>
+<div class="soc"><a href="#">GitHub</a><a href="#">Discord: airomatic</a><a href="#">SpigotMC</a><a href="#">YouTube</a></div>
+</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
